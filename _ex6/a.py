@@ -1,6 +1,7 @@
 
-from _ex6.agents import agents as a
+from _ex6 import agents as a
 
-a.auto_setup()
+def setup(app):
+    a.add_default_agents(app)
 
 
